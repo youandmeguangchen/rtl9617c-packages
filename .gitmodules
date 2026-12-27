@@ -20,8 +20,8 @@
 	branch = main
 [submodule "luci-app-rtl9617c-qos-v2"]
 	path = luci-app-rtl9617c-qos-v2
-	url = https://github.com/crysister/luci-app-rtl9617c-qos-v2.git
-	branch = main
+	url = https://github.com/youandmeguangchen/luci-app-rtl9617c-qos-v2.git
+	branch = tyfza1-asic-p0-20261227
 [submodule "rtl9617c-wfo"]
 	path = rtl9617c-wfo
 	url = https://github.com/crysister/rtl9617c-wfo.git
